@@ -1,0 +1,8 @@
+mne                # Elaborazione segnale EEG (Filtri, Epochs, Baseline)
+numpy              # Operazioni veloci su array e calcoli matriciali
+pandas             # Gestione strutture dati e DataFrame per la sequenza trial
+matplotlib         # Plot dei grafici ERP e distanze di debug
+joblib             # Salvataggio e caricamento dei profili utente (.pkl)
+pylsl              # Lab Streaming Layer per invio/ricezione dati in tempo reale
+sounddevice        # Generazione e riproduzione dei beeps acustici
+pyriemann          # Calcolo delle matrici di covarianza e classificazione nello spazio di Riemann
